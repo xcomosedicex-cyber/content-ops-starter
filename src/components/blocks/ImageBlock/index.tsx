@@ -20,7 +20,8 @@ export default function ImageBlock(props) {
                 'sb-component-block',
                 'sb-component-image-block',
                 className,
-                styles?.self?.margin ? mapStyles({ margin: styles?.self?.margin }) : undefined
+                styles?.self?.margin ? mapStyles({ margin: styles?.self?.margin }) : undefined,
+                styles?.self?.maxWidth
             )}
             {...annotations}
         >
