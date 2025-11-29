@@ -4,14 +4,13 @@ slug: /
 sections:
   - type: GenericSection
     title:
-      text: Unblock your team boost your time to production
+      text: ''
       color: text-dark
       type: TitleBlock
-    subtitle: Subtitle goes here
+    subtitle: Spanish Translation Trivia Game
     text: >
-      A Netlify Create website is a git repo that you own. Every code commit is
-      instantly reflected in the visual editor and since every visual edit is a
-      git commit, git workflows and collaboration just work.
+      Test your Spanish vocabulary skills with this fun trivia game! Players are
+      shown an English word and must guess the correct Spanish translation.
     actions:
       - label: Get started
         altText: ''
@@ -32,12 +31,15 @@ sections:
         elementId: ''
         type: Link
     media:
-      url: /images/main-hero.svg
-      altText: Unblock your team boost your time to production preview
+      url: /images/dice.png
+      altText: Spanish Translation Trivia Game
       elementId: ''
       type: ImageBlock
+      styles:
+        self:
+          maxWidth: max-w-xs
     badge:
-      label: This is a badge
+      label: Trivia Game
       color: text-primary
       type: Badge
     elementId: ''
